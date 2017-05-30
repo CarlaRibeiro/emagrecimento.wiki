@@ -5,7 +5,6 @@ Youtube: [https://www.youtube.com/watch?v=2ogP3cOsRD8&](https://www.youtube.com/
 Vimeo: [https://vimeo.com/219570206](https://vimeo.com/219570206)<br/>
 Tumblr: [https://www.tumblr.com/blog/carlaribeirooficial](https://www.tumblr.com/blog/carlaribeirooficial)<br/>
 Flickr:  [https://www.flickr.com/photos/151143012@N02/34608943440/in/dateposted-public/](https://www.flickr.com/photos/151143012@N02/34608943440/in/dateposted-public/) <br/>
-Guthub:[LINK](LINK)<br/>
-Instagram:[LINK](LINK)<br/>
-About.me:[LINK](LINK)<br/>
-Twitter:[LINK](LINK)<br/>
+Instagram:[https://www.instagram.com/contatocarlaribeiro/](https://www.instagram.com/contatocarlaribeiro/)<br/>
+About.me:[https://about.me/carlar](https://about.me/carlar)<br/>
+Twitter:[https://twitter.com/RibeiroCarlaCon](https://twitter.com/RibeiroCarlaCon)<br/>
